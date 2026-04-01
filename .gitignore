@@ -1,0 +1,9 @@
+# Ignore everything in the folder
+*
+
+# But do NOT ignore these specific files
+!.gitignore
+!Brewfile
+!.zshrc
+!.gitconfig
+!scripts/
